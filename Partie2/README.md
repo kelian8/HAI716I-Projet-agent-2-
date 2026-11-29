@@ -2,7 +2,7 @@ Pour lancer les differente versions du projet retracant les differentes etapes d
 
 
 Honnete_etape1/
-    et d'y taper soit :
+    et d'y taper soit (selon que vous vous trouviez sur linux ou windows) :
         py Deroulement.py
 ou
         python3 Deroulement.py
@@ -10,12 +10,12 @@ ou
 ou
 
 Strategique_etape2/
-    et d'y taper pour les deux strategies en meme temps soit :
+    et d'y taper pour les deux strategies en meme temps soit (selon que vous vous trouviez sur linux ou windows) :
         py Deroulement.py
 ou
         python3 Deroulement.py
 
-    Pour le déroulement en écartant la strategie bete et malhonnete :
+    Pour le déroulement en écartant la strategie bete et malhonnete (selon que vous vous trouviez sur linux ou windows) :
         py Deroulement2.py
 ou
         python3 Deroulement2.py
@@ -23,7 +23,7 @@ ou
 ou
 
 Protocole_etape3_1/
-    et d'y taper soit :
+    et d'y taper soit (selon que vous vous trouviez sur linux ou windows) :
         py Deroulement.py
 ou
         python3 Deroulement.py
@@ -31,7 +31,7 @@ ou
 ou
 
 Protocole_etape3_2/
-    et d'y taper soit :
+    et d'y taper soit (selon que vous vous trouviez sur linux ou windows) :
         py Deroulement.py
 ou
         python3 Deroulement.py
