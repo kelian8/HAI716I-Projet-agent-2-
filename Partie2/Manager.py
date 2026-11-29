@@ -1,3 +1,5 @@
+from Logger import logger
+
 class Manager : 
     taches : list;
     cout_tot: int
@@ -16,15 +18,15 @@ class Manager :
     def annonce(self):
         if len(self.taches)>0:
             contrat = self.taches[len(self.taches)-1]
-            print("Annonce du contrat de livraison : ") 
-            print(f"depart : {contrat[0]}, arrivée : {contrat[1]}.")
-            print(f"Annonce faite aux robot : ")
+            logger.info("Annonce du contrat de livraison : ") 
+            logger.info(f"depart : {contrat[0]}, arrivée : {contrat[1]}.")
+            logger.info(f"Annonce faite aux robot : ")
             for cle in self.repartition:
                 cle.prop = contrat
-                print(f"robot d'id : {cle.id}")
+                logger.info(f"robot d'id : {cle.id}")
             return 1
         else :
-            print("Plus de contrat à proposer aux robots")
+            logger.info("Plus de contrat à proposer aux robots")
             return 2
 
 
@@ -38,10 +40,11 @@ class Manager :
                     rob_min = (cle,cout)
         
         if rob_min!=(None,float('inf')):
-            print(f"le cout minimal est {rob_min[1]} et il est proposé par le robot  {rob_min[0].id}")
-            print(f"le contrat, depart : {contrat[0]}, arrivée : {contrat[1]} est attribué au robot {rob_min[0].id}")
+            logger.info(f"le cout minimal est {rob_min[1]} et il est proposé par le robot  {rob_min[0].id}")
+            logger.info(f"le contrat, depart : {contrat[0]}, arrivée : {contrat[1]} est attribué au robot {rob_min[0].id}")
             rob_min[0].contrat = contrat
             return rob_min[0]
         
         else:
-            print("Aucun robot n'a accepté le contrat \n")
+            logger.info("Aucun robot n'a accepté le contrat \n")
+            return None
