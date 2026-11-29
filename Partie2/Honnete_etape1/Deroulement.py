@@ -1,3 +1,10 @@
+import sys
+from pathlib import Path
+
+dossier_parent = Path(__file__).resolve().parent.parent
+sys.path.append(str(dossier_parent))
+
+
 from Robot import *
 from Manager import * 
 from Logger import logger
